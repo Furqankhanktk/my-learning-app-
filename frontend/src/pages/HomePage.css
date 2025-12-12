@@ -1,0 +1,449 @@
+.homepage {
+  padding: 2rem;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem 2rem;
+  background: var(--hero-gradient);
+  color: var(--button-text);
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  transition: height 0.5s ease-in-out, padding 0.5s ease-in-out, margin 0.5s ease-in-out, opacity 0.5s ease-in-out;
+  overflow: hidden;
+}
+
+.hero-section.hidden {
+  height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+  opacity: 0;
+}
+
+.hero-text h1 {
+  margin: 0;
+  font-size: 2.8rem;
+}
+
+.hero-illustration {
+  width: 150px;
+  height: 150px;
+  /* Placeholder style - a simple circle. An SVG or image would replace this. */
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  /* A simple pseudo-element to look like a book/pencil icon */
+  position: relative;
+}
+.hero-illustration::before {
+  content: '🎓';
+  font-size: 60px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+.selection-wizard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.selector {
+  background-color: var(--header-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--header-border);
+  transition: background-color 0.3s ease-in-out, border-color 0.3s ease-in-out;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.card {
+  background-color: var(--background-color);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--header-border);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out, background-color 0.3s ease-in-out, border-color 0.3s ease-in-out;
+  min-width: 160px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card.selected {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border-color: var(--button-hover-bg);
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card-icon {
+  font-size: 2.5rem;
+  color: var(--logo-color);
+}
+
+.card.selected .card-icon {
+  color: var(--button-text);
+}
+
+.card-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.topic-content {
+  margin-top: 2rem;
+  padding: 2rem;
+  background-color: var(--header-bg);
+  border-radius: 8px;
+  border: 1px solid var(--header-border);
+}
+
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 */
+  height: 0;
+  overflow: hidden;
+  max-width: 100%;
+  background: #000;
+  margin: 1rem 0;
+  border-radius: 8px;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.download-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.download-button:hover {
+  background-color: #218838;
+}
+
+.selector-prompt {
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cta-button {
+  padding: 1rem 2rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--button-text);
+  background-color: var(--button-bg);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  animation: pulse 2s infinite;
+}
+
+.cta-button:hover {
+  animation-play-state: paused;
+  background-color: var(--button-hover-bg);
+}
+
+.selection-path {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+  text-align: left;
+}
+
+.path-item {
+  cursor: pointer;
+  color: var(--logo-color);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.path-item:hover {
+  text-decoration: underline;
+}
+
+.path-separator {
+  margin: 0 0.5rem;
+}
+
+/* New Sections Styling */
+section {
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2.5rem;
+  color: var(--text-color);
+}
+
+/* Features Section */
+.features-section {
+  background-color: var(--header-bg);
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.feature-card {
+  background-color: var(--background-color);
+  background-image: linear-gradient(135deg, var(--background-color) 0%, var(--header-bg) 100%);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  border: 1px solid var(--header-border);
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(var(--logo-color-rgb), 0.5), 0 0 0 3px var(--logo-color); /* Glow effect */
+  border-color: var(--logo-color);
+}
+
+.feature-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: var(--header-border);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 1rem auto;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+.feature-icon svg {
+  font-size: 2.5rem; /* Adjusted for container */
+  color: var(--logo-color);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover .feature-icon svg {
+  transform: scale(1.1);
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  margin-bottom: 0.8rem;
+}
+
+.feature-card p {
+  color: var(--text-color);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+  background-color: var(--background-color);
+}
+
+.testimonial-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.testimonial-card {
+  background-color: var(--header-bg);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  border: 1px solid var(--header-border);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.testimonial-card p {
+  font-style: italic;
+  color: var(--text-color);
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.student-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--header-border);
+  padding-top: 1rem;
+}
+
+.student-name {
+  font-weight: bold;
+  color: var(--logo-color);
+}
+
+.student-grade {
+  font-size: 0.9rem;
+  color: var(--text-color);
+}
+
+/* Journey Section */
+.journey-section {
+  background-color: var(--header-bg);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.journey-graphic {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+  padding: 2rem 0;
+  background: linear-gradient(to right, var(--button-bg), var(--logo-color));
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden; /* For pseudo-elements */
+}
+
+.journey-graphic::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(-45deg,
+      rgba(255, 255, 255, 0.1) 0,
+      rgba(255, 255, 255, 0.1) 5px,
+      transparent 5px,
+      transparent 10px);
+  opacity: 0.3;
+}
+
+
+.path-segment {
+  background-color: var(--button-text);
+  color: var(--button-bg);
+  padding: 0.75rem 1.2rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 1; /* Above the pattern */
+}
+
+.path-segment.start {
+  background-color: #4CAF50; /* Green for start */
+  color: white;
+}
+
+.path-segment.end {
+  background-color: #FFC107; /* Amber for end */
+  color: #333;
+}
+
+.journey-section p {
+  color: var(--text-color);
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+}
+
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+  .homepage {
+    padding: 1rem;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+    text-align: center;
+  }
+
+  .hero-illustration {
+    display: none; /* Hide illustration on smaller screens to save space */
+  }
+
+  .cta-button {
+    font-size: 1.1rem;
+  }
+
+  section {
+    padding: 3rem 1rem;
+  }
+
+  section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .feature-cards,
+  .testimonial-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-graphic {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
