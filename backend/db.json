@@ -1,0 +1,302 @@
+{
+  "users": [
+    {
+      "id": "admin-01",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "$2b$10$pS.EWeQFtwxwMiS66Iq7AuMgJymJsoSYSU8k8blz2QjOPs1GLch5S",
+      "role": "admin"
+    },
+    {
+      "id": "ZdvtC6Du6c9fF1tLGLElI",
+      "name": "FURQAN UDDIN",
+      "email": "iamfurqanuddin@gmail.com",
+      "password": "$2b$10$f8VZa8TtWq64jnMSQQnF7O9TJS3/sVVC3WCaw.wcy8wc02AKQ8DJa",
+      "role": "teacher"
+    }
+  ],
+  "curriculum": {
+    "grades": [
+      {
+        "id": "reQ1yaWt90inQQkZgLem4",
+        "name": "Grade 8",
+        "icon": "FaMicroscope"
+      },
+      {
+        "id": "zx5grkemsjtMqWzNDwfso",
+        "name": "grade 9",
+        "icon": "FaLandmark"
+      },
+      {
+        "id": "wFGATL16H4l2OseT2EE0S",
+        "name": "grade 10",
+        "icon": "FaFlask"
+      },
+      {
+        "id": "Sc11BXDj5zCQ0HsE2ZNfB",
+        "name": "class prep",
+        "icon": "FaGlobe"
+      }
+    ],
+    "subjects": {
+      "reQ1yaWt90inQQkZgLem4": [
+        {
+          "id": "7WHJ6tLSrG1RLC8mYjtVe",
+          "name": "FURQAN UDDIN",
+          "icon": "FaPencilRuler"
+        }
+      ],
+      "zx5grkemsjtMqWzNDwfso": [
+        {
+          "id": "8JyMXx5HeEMkcb89kh3gA",
+          "name": "FURQAN UDDIN",
+          "icon": "FaPencilRuler"
+        }
+      ],
+      "wFGATL16H4l2OseT2EE0S": [],
+      "Sc11BXDj5zCQ0HsE2ZNfB": []
+    },
+    "chapters": {
+      "s7-math": [
+        {
+          "id": "c7-m1",
+          "name": "Chapter 1: Integers"
+        },
+        {
+          "id": "c7-m2",
+          "name": "Chapter 2: Fractions and Decimals"
+        }
+      ],
+      "s7-science": [
+        {
+          "id": "c7-s1",
+          "name": "Chapter 1: Nutrition in Plants"
+        },
+        {
+          "id": "c7-s2",
+          "name": "Chapter 2: Heat"
+        }
+      ],
+      "s7-history": [
+        {
+          "id": "c7-h1",
+          "name": "Chapter 1: The Mughal Empire"
+        },
+        {
+          "id": "c7-h2",
+          "name": "Chapter 2: Rulers and Buildings"
+        }
+      ],
+      "s8-math": [
+        {
+          "id": "c8-m1",
+          "name": "Chapter 1: Rational Numbers"
+        },
+        {
+          "id": "c8-m2",
+          "name": "Chapter 2: Linear Equations"
+        }
+      ],
+      "s8-science": [
+        {
+          "id": "c8-s1",
+          "name": "Chapter 1: Cell Structure"
+        },
+        {
+          "id": "c8-s2",
+          "name": "Chapter 2: Microorganisms"
+        },
+        {
+          "id": "c8-s3",
+          "name": "Chapter 3: Reproduction in Animals"
+        }
+      ],
+      "s8-geography": [
+        {
+          "id": "c8-g1",
+          "name": "Chapter 1: Resources"
+        }
+      ],
+      "s9-geometry": [
+        {
+          "id": "c9-geo1",
+          "name": "Chapter 1: Lines and Angles"
+        }
+      ],
+      "-CDUrcU8e1IR2mi8PKX2R": [
+        {
+          "id": "8rT0RoynKM6KgbpezHybv",
+          "name": "dasda"
+        }
+      ],
+      "7WHJ6tLSrG1RLC8mYjtVe": [
+        {
+          "id": "lm-prtWRQ50QImdD6kJ5P",
+          "name": "dasda"
+        },
+        {
+          "id": "GXZldehFKBCsWe2cFPHu5",
+          "name": "helo"
+        }
+      ],
+      "8JyMXx5HeEMkcb89kh3gA": []
+    },
+    "topics": {
+      "c7-m1": [
+        {
+          "id": "t7-m1-1",
+          "name": "Properties of Integers",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t1.pdf"
+        },
+        {
+          "id": "t7-m1-2",
+          "name": "Multiplication and Division",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t2.pdf"
+        }
+      ],
+      "c7-m2": [
+        {
+          "id": "t7-m2-1",
+          "name": "How to Multiply Fractions",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t3.pdf"
+        }
+      ],
+      "c7-m3": [
+        {
+          "id": "t7-m3-1",
+          "name": "Solving One-Step Equations",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t4.pdf"
+        }
+      ],
+      "c7-s1": [
+        {
+          "id": "t7-s1-1",
+          "name": "Modes of Nutrition",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t5.pdf"
+        },
+        {
+          "id": "t7-s1-2",
+          "name": "Photosynthesis",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t6.pdf"
+        }
+      ],
+      "c7-s2": [
+        {
+          "id": "t7-s2-1",
+          "name": "Measuring Temperature",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t7.pdf"
+        }
+      ],
+      "c7-h1": [
+        {
+          "id": "t7-h1-1",
+          "name": "Babur and Humayun",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t8.pdf"
+        }
+      ],
+      "c7-h2": [
+        {
+          "id": "t7-h2-1",
+          "name": "The Taj Mahal",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t9.pdf"
+        }
+      ],
+      "c8-m1": [
+        {
+          "id": "t8-m1-1",
+          "name": "Properties of Rational Numbers",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t10.pdf"
+        }
+      ],
+      "c8-m2": [
+        {
+          "id": "t8-m2-1",
+          "name": "Variables on Both Sides",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t11.pdf"
+        }
+      ],
+      "c8-s1": [
+        {
+          "id": "t8-s1-1",
+          "name": "The Nucleus",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t12.pdf"
+        }
+      ],
+      "c8-s2": [
+        {
+          "id": "t8-s2-1",
+          "name": "Viruses vs Bacteria",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t13.pdf"
+        },
+        {
+          "id": "t8-s2-2",
+          "name": "Food Preservation",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t14.pdf"
+        }
+      ],
+      "c8-s3": [
+        {
+          "id": "t8-s3-1",
+          "name": "Modes of Reproduction",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t15.pdf"
+        }
+      ],
+      "c8-g1": [
+        {
+          "id": "t8-g1-1",
+          "name": "Types of Resources",
+          "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "pdf": "/notes/t16.pdf"
+        }
+      ],
+      "c9-geo1": [
+        {
+          "id": "PXttor_bSYathKcHGbAhz",
+          "name": "Furqan uddin",
+          "video": "https://youtu.be/9UNIK5wIKBU?si=AaHJJpXfA0zfTyZu",
+          "pdf": "https://youtu.be/9UNIK5wIKBU?si=AaHJJpXfA0zfTyZu"
+        }
+      ],
+      "5cRtHlFcQQCYV1h-inHQR": [
+        {
+          "id": "1DG2rEJ_8lhmY5rKHZR05",
+          "name": "heloo bhai",
+          "video": "https://youtu.be/9UNIK5wIKBU?si=AaHJJpXfA0zfTyZu",
+          "pdf": "https://youtu.be/9UNIK5wIKBU?si=AaHJJpXfA0zfTyZu"
+        }
+      ],
+      "8rT0RoynKM6KgbpezHybv": [
+        {
+          "id": "4P9MwCj85Hxr-ZWTKD62P",
+          "name": "Furqan uddin",
+          "video": "https://youtu.be/9UNIK5wIKBU?si=AaHJJpXfA0zfTyZu",
+          "pdf": "https://youtu.be/9UNIK5wIKBU?si=AaHJJpXfA0zfTyZu"
+        }
+      ],
+      "lm-prtWRQ50QImdD6kJ5P": [
+        {
+          "id": "4sCm1ikluEPONfDyOcSjr",
+          "name": "Furqan uddin",
+          "video": "https://youtu.be/UtXzdmpysmU?si=RhKycDhwBFwa6cjq",
+          "pdf": "https://youtu.be/9UNIK5wIKBU?si=AaHJJpXfA0zfTyZu"
+        }
+      ],
+      "GXZldehFKBCsWe2cFPHu5": []
+    }
+  }
+}

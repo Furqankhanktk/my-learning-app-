@@ -1,0 +1,112 @@
+.teacher-dashboard {
+  padding: 2rem;
+  max-width: 1400px; /* Increase max-width for two columns */
+  margin: 0 auto;
+  color: var(--text-color);
+}
+
+.teacher-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--header-border);
+}
+
+.teacher-header h2 {
+  font-size: 2.5rem;
+  color: var(--logo-color);
+  margin: 0;
+}
+
+.logout-button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.logout-button:hover {
+  background-color: #c82333;
+}
+
+.error-message {
+  color: #e53e3e;
+  background-color: rgba(229, 62, 62, 0.1);
+  border: 1px solid rgba(229, 62, 62, 0.4);
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.teacher-dashboard-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr; /* Adjust column ratio as needed */
+  gap: 2rem;
+  align-items: start;
+}
+
+.curriculum-tree-panel, .detail-panel {
+  background-color: var(--header-bg);
+  border-radius: 12px;
+  border: 1px solid var(--header-border);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.curriculum-tree-panel {
+    padding: 1.5rem;
+}
+
+.tree-panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--header-border);
+}
+
+.tree-panel-header h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: var(--text-color);
+}
+
+.add-button {
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+  
+.add-button:hover {
+    background-color: var(--button-hover-bg);
+}
+
+.detail-panel {
+    position: sticky;
+    top: 100px; /* Offset for sticky header */
+    padding: 2rem;
+}
+
+.detail-panel-placeholder {
+    text-align: center;
+    color: var(--text-color);
+    opacity: 0.6;
+    padding: 4rem 2rem;
+}
+
+.detail-panel-placeholder h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}

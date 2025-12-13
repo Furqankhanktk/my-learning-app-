@@ -1,0 +1,142 @@
+.admin-dashboard {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: var(--text-color);
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--header-border);
+}
+
+.admin-header h2 {
+  font-size: 2.5rem;
+  color: var(--logo-color);
+  margin: 0;
+}
+
+.logout-button {
+  background-color: #dc3545; /* Red for danger/logout */
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.logout-button:hover {
+  background-color: #c82333;
+}
+
+.error-message {
+  color: #e53e3e; /* Red */
+  background-color: rgba(229, 62, 62, 0.1);
+  border: 1px solid rgba(229, 62, 62, 0.4);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.user-management {
+  background-color: var(--header-bg);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--header-border);
+}
+
+.user-management h3 {
+  font-size: 1.8rem;
+  color: var(--text-color);
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.users-list table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+}
+
+.users-list th, .users-list td {
+  border: 1px solid var(--header-border);
+  padding: 0.8rem;
+  text-align: left;
+}
+
+.users-list th {
+  background-color: var(--background-color);
+  color: var(--logo-color);
+  font-weight: bold;
+}
+
+.users-list tr:nth-child(even) {
+  background-color: var(--background-color);
+}
+
+.users-list tr:hover {
+  background-color: rgba(var(--logo-color-rgb), 0.1);
+}
+
+.action-button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-right: 0.5rem;
+}
+
+.action-button.edit {
+  background-color: #007bff; /* Blue */
+}
+
+.action-button.edit:hover {
+  background-color: #0056b3;
+}
+
+.action-button.delete {
+  background-color: #dc3545; /* Red */
+}
+
+.action-button.delete:hover {
+  background-color: #c82333;
+}
+
+.add-user-section {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--header-border);
+}
+
+.add-user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.add-button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: var(--button-hover-bg);
+}

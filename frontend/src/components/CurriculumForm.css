@@ -1,0 +1,106 @@
+.curriculum-form-container {
+  background-color: var(--header-bg);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--header-border);
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.curriculum-form-container h4 {
+  color: var(--logo-color);
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.curriculum-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.curriculum-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.curriculum-form input[type="text"],
+.curriculum-form input[type="url"],
+.curriculum-form select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--header-border);
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.curriculum-form input:focus,
+.curriculum-form select:focus {
+  outline: none;
+  border-color: var(--logo-color);
+  box-shadow: 0 0 0 3px rgba(var(--logo-color-rgb), 0.3);
+}
+
+.curriculum-form .error-message {
+  color: #e53e3e; /* Red */
+  background-color: rgba(229, 62, 62, 0.1);
+  border: 1px solid rgba(229, 62, 62, 0.4);
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.selected-icon-preview {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.selected-icon-preview svg {
+    color: var(--logo-color);
+    font-size: 1.2rem;
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    justify-content: flex-end; /* Align buttons to the right */
+}
+
+.submit-button, .cancel-button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+}
+
+.submit-button:hover {
+  background-color: var(--button-hover-bg);
+}
+
+.cancel-button {
+    background-color: var(--header-border);
+    color: var(--text-color);
+}
+
+.cancel-button:hover {
+    background-color: var(--text-color);
+    color: var(--background-color);
+}

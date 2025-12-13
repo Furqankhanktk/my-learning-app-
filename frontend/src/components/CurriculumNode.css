@@ -1,0 +1,108 @@
+.curriculum-node {
+  margin-bottom: 0.25rem;
+  padding-left: var(--level-indent, 1rem);
+  border-left: 2px solid var(--header-border);
+  transition: background-color 0.2s ease;
+}
+
+.node-header {
+  display: flex;
+  /* justify-content: space-between; -- REMOVED */
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  border-radius: 5px;
+  transition: background-color 0.2s ease;
+  position: relative;
+}
+
+.node-header:hover {
+  background-color: rgba(var(--logo-color-rgb), 0.05);
+}
+
+.node-name {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.name-text {
+  margin-left: 0.5rem;
+}
+
+.expand-toggle {
+  margin-right: 0.5rem;
+  font-size: 0.8em;
+  color: var(--logo-color);
+  transition: transform 0.2s ease;
+}
+
+.node-header .node-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-left: auto; /* Pushes to the right */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.node-header:hover .node-actions {
+  opacity: 1;
+  visibility: visible;
+}
+
+.node-actions .action-button {
+  border: none;
+  border-radius: 5px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  white-space: nowrap;
+}
+
+.node-actions .action-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.action-button.add {
+  background-color: #28a745;
+  color: white;
+}
+
+.action-button.edit {
+  background-color: #007bff;
+  color: white;
+}
+
+.action-button.delete {
+  background-color: #dc3545;
+  color: white;
+}
+
+.node-children {
+  margin-top: 0.5rem;
+  border-top: 1px dashed var(--header-border);
+  padding-top: 0.5rem;
+  padding-left: 1rem;
+}
+
+/* Level specific indentation */
+.curriculum-node.level-0 { --level-indent: 0rem; border-left: none; }
+.curriculum-node.level-1 { --level-indent: 1rem; }
+.curriculum-node.level-2 { --level-indent: 2rem; }
+.curriculum-node.level-3 { --level-indent: 3rem; }
+
+.loading-message, .error-message {
+  padding: 0.5rem 1rem;
+  margin: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-color);
+  background-color: var(--background-color);
+  border: 1px solid var(--header-border);
+  border-radius: 5px;
+}
