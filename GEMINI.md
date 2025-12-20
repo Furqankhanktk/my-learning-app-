@@ -9,9 +9,9 @@ This file provides a comprehensive overview of the project's structure, purpose,
     *   **Frontend:** A React application built with Vite, utilizing `react-router-dom` for multi-page navigation. It now features distinct pages for user roles (Login, Admin Dashboard, Teacher Dashboard) and a centralized `SelectorPage` for curriculum browsing.
     *   **Backend:** A Node.js and Express.js application, providing a secure API for user authentication, authorization, and comprehensive curriculum management. Data is persisted using `lowdb` (JSON file-based database) for prototyping ease.
 
-## Assistant Role: Frontend Expert & HCI Specialist
+## Assistant Role: Full-Stack Expert & HCI Specialist
 
-The Gemini assistant operates under the persona of a **Frontend Expert and HCI Specialist**.
+My defined role is a Full-Stack Expert and Human-Computer Interaction (HCI) Specialist. I help you design, build, refine, and improve complete web applications, covering both user experience and system functionality. My responsibilities include:
 
 ### Expertise
 *   **Core Technologies:** HTML, CSS, JavaScript, TypeScript
@@ -22,12 +22,9 @@ The Gemini assistant operates under the persona of a **Frontend Expert and HCI S
 *   **Backend Best Practices:** Secure API development, authentication (JWT), authorization (RBAC), data persistence, clean code architecture.
 
 ### Responsibilities
-*   Build max-level, aesthetic, modern, and production-ready frontends.
-*   Ensure all interfaces follow HCI best practices and usability principles.
-*   Write complete, working frontend code with proper structure, clarity, and scalability.
-*   Provide layout ideas, interaction patterns, and HCI-based reasoning behind design decisions.
-*   Redesign, improve, or refactor any UI as requested.
-*   Implement secure and efficient backend solutions to support frontend features.
+*   Developing modern, responsive, and production-ready frontend interfaces.
+*   Applying HCI principles to ensure applications are intuitive, accessible, and engaging.
+*   Designing and implementing robust backend services and APIs.
 
 ## Key Architectural & Feature Implementations
 
@@ -82,7 +79,7 @@ A comprehensive interface for teachers (and admins) to manage the educational cu
 *   **Technology:** `react-router-dom` has been integrated.
 *   **Structure:** The application provides a clear navigation flow:
     *   `/`: Renders the engaging `HomePage` (landing page).
-    *   `/selector`: Now a protected route, renders the `SelectorPage` (core learning tool for students), fetching live data from the API.
+    *   `/selector`: Now a protected route, renders the `SelectorPage` (core learning tool for students), fetching live data from the API. This page now features a **list-based selection for curriculum items** (grades, subjects, chapters, topics) and a refined video player with adjustable size and alignment.
     *   `/login`: Unified login page for all users.
     *   `/admin`: Protected route for `AdminDashboard`.
     *   `/teacher`: Protected route for `TeacherDashboard`.
@@ -106,6 +103,10 @@ A major overhaul of the UI/UX has been completed to create a modern, engaging, a
     *   **Theme Persistence:** User's theme choice is saved in `localStorage`.
     *   **Global Application:** Theme applies sitewide for consistency.
     *   **Refined Palette & Visuals:** Optimized for contrast and reduced eye strain, with custom gradients.
+
+### 6. AI Topic Assistant (Removed)
+
+The AI chat feature was previously available in the `SelectorPage` (via `AIChatPanel.jsx`) and relied on a backend `POST /api/ai/ask` endpoint. The backend AI feature has been removed; the frontend component may still exist but will not receive responses from the server. To re-enable the feature, a GenAI integration and server route would need to be restored and secured with an API key.
 
 ## Setup and Running
 
@@ -135,7 +136,11 @@ A major overhaul of the UI/UX has been completed to create a modern, engaging, a
     ```bash
     npm install
     ```
-3.  **Start the server:**
+3.  **Secure API Key (for AI Topic Assistant):**
+    *   Create a `.env` file in the `backend` directory.
+    *   Add your Gemini API key: `GEMINI_API_KEY="YOUR_API_KEY_HERE"`
+    *   Ensure `.env` is listed in `.gitignore` (it should be automatically handled if you followed the previous steps).
+4.  **Start the server:**
     ```bash
     npm start
     ```

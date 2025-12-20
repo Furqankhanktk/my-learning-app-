@@ -110,3 +110,60 @@
     font-size: 1.8rem;
     margin-bottom: 1rem;
 }
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .teacher-dashboard-layout {
+    grid-template-columns: 1fr; /* Stack columns */
+  }
+
+  .detail-panel {
+    position: static; /* Remove stickiness on smaller screens */
+    top: auto;
+    margin-top: 2rem; /* Add some space between the stacked panels */
+  }
+}
+
+@media (max-width: 768px) {
+  .teacher-dashboard {
+    padding: 1rem;
+  }
+
+  .teacher-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .teacher-header h2 {
+    font-size: 2rem;
+  }
+
+  .logout-button {
+    padding: 0.6rem 1.2rem;
+    width: 100%;
+  }
+
+  .curriculum-tree-panel, .detail-panel {
+    padding: 1rem;
+  }
+
+  .tree-panel-header h3 {
+    font-size: 1.3rem;
+  }
+
+  .add-button {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .detail-panel-placeholder {
+    padding: 2rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .teacher-header h2 {
+    font-size: 1.8rem;
+  }
+}

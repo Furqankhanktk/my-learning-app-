@@ -104,3 +104,33 @@
     background-color: var(--text-color);
     color: var(--background-color);
 }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .curriculum-form-container {
+        margin-top: 1rem;
+        padding: 1rem;
+    }
+
+    .curriculum-form-container h4 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }
+
+    .curriculum-form input[type="text"],
+    .curriculum-form input[type="url"],
+    .curriculum-form select {
+        padding: 0.6rem 0.8rem;
+        font-size: 0.9rem;
+    }
+
+    .form-actions {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .submit-button, .cancel-button {
+        width: 100%;
+        padding: 0.8rem;
+    }
+}

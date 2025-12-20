@@ -6,6 +6,8 @@ import { Low } from 'lowdb';
 import { JSONFile } from 'lowdb/node';
 import { nanoid } from 'nanoid';
 import { lmsData as initialLmsData } from './lmsData.js'; // Import initial LMS data
+import 'dotenv/config'; // Load environment variables
+// NOTE: AI chat feature removed. Previously used Google GenAI client.
 
 // --- Database Setup ---
 const adapter = new JSONFile('db.json');
@@ -21,6 +23,14 @@ const PORT = process.env.PORT || 5000;
 // For development, allowing all is fine.
 app.use(cors());
 app.use(express.json());
+
+// Short-circuit any AI-related requests: AI chat feature removed
+app.use((req, res, next) => {
+  if (req.path && req.path.startsWith('/api/ai')) {
+    return res.status(410).json({ message: 'AI chat feature has been removed from the backend.' });
+  }
+  next();
+});
 
 // --- Middleware: Authenticate Token ---
 // This middleware verifies the JWT from the request header
@@ -736,6 +746,11 @@ curriculumRouter.delete('/topic/:id', authenticateToken, authorizeRoles('admin',
 
 
 app.use('/api/curriculum', curriculumRouter);
+
+// AI chat feature removed: respond with 410 for any /api/ai requests so frontend receives a clear message
+app.use('/api/ai', (req, res) => {
+  res.status(410).json({ message: 'AI chat feature has been removed from the backend.' });
+});
 
 
 // --- Server Initialization ---

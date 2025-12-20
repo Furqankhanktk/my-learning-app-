@@ -88,3 +88,12 @@
   margin-bottom: 1.5rem;
   text-align: center;
 }
+
+@media (max-width: 480px) {
+  .login-page {
+    padding: 1rem;
+  }
+  .login-container {
+    padding: 2rem;
+  }
+}

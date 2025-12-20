@@ -70,6 +70,7 @@ const AdminDashboard = () => {
             {users.length === 0 ? (
               <p>No users registered yet.</p>
             ) : (
+              <div className="table-container">
               <table>
                 <thead>
                   <tr>
@@ -95,6 +96,7 @@ const AdminDashboard = () => {
                   ))}
                 </tbody>
               </table>
+            </div>
             )}
           </div>
 

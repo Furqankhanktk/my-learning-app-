@@ -66,3 +66,9 @@
 .add-user-button:hover {
   background-color: var(--button-hover-bg);
 }
+
+@media (max-width: 768px) {
+  .add-user-form {
+    padding: 1rem;
+  }
+}

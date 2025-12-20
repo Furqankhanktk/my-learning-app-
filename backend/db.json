@@ -13,48 +13,63 @@
       "email": "iamfurqanuddin@gmail.com",
       "password": "$2b$10$f8VZa8TtWq64jnMSQQnF7O9TJS3/sVVC3WCaw.wcy8wc02AKQ8DJa",
       "role": "teacher"
+    },
+    {
+      "id": "viHenljMvuSQJy1IaqLXe",
+      "name": "Grade 8",
+      "email": "hello@example.com",
+      "password": "$2b$10$7Tr7OPMWZrDTXofukqbDyeM.Ff4bOfLAu.ZcPw8RlA6tIuVMF3N1i",
+      "role": "student"
     }
   ],
   "curriculum": {
     "grades": [
       {
-        "id": "reQ1yaWt90inQQkZgLem4",
-        "name": "Grade 8",
+        "id": "hr4ctnJPcrcFnRQw6tN4S",
+        "name": "1st SEMESTER ",
+        "icon": "FaPencilRuler"
+      },
+      {
+        "id": "W66-_sdwRgGbPk3jDsew3",
+        "name": "2nd SEMESTER",
         "icon": "FaMicroscope"
-      },
-      {
-        "id": "zx5grkemsjtMqWzNDwfso",
-        "name": "grade 9",
-        "icon": "FaLandmark"
-      },
-      {
-        "id": "wFGATL16H4l2OseT2EE0S",
-        "name": "grade 10",
-        "icon": "FaFlask"
-      },
-      {
-        "id": "Sc11BXDj5zCQ0HsE2ZNfB",
-        "name": "class prep",
-        "icon": "FaGlobe"
       }
     ],
     "subjects": {
-      "reQ1yaWt90inQQkZgLem4": [
+      "hr4ctnJPcrcFnRQw6tN4S": [
         {
-          "id": "7WHJ6tLSrG1RLC8mYjtVe",
-          "name": "FURQAN UDDIN",
-          "icon": "FaPencilRuler"
+          "id": "JBxcu_wc2strVJwCP3b2T",
+          "name": "ICT",
+          "icon": "FaMicroscope"
+        },
+        {
+          "id": "meBGr7EtYzSkG5BpjfYry",
+          "name": "FUNDAMENTALS OF PROGRAMMING",
+          "icon": "FaCalculator"
+        },
+        {
+          "id": "k_ytQJV6-Gh-Z49uWAUW3",
+          "name": "APPLIED MATHS",
+          "icon": "FaBook"
         }
       ],
-      "zx5grkemsjtMqWzNDwfso": [
+      "W66-_sdwRgGbPk3jDsew3": [
         {
-          "id": "8JyMXx5HeEMkcb89kh3gA",
-          "name": "FURQAN UDDIN",
-          "icon": "FaPencilRuler"
+          "id": "TYY4vcETRGVcmoWUXzCcW",
+          "name": "DSA",
+          "icon": "FaBook"
+        },
+        {
+          "id": "BCd4x2GSW2gNlVn_1m4vi",
+          "name": "DAA",
+          "icon": "FaBook"
+        },
+        {
+          "id": "WfwTMMpLIvmPvRBG5wpXl",
+          "name": "AI",
+          "icon": "FaBook"
         }
-      ],
-      "wFGATL16H4l2OseT2EE0S": [],
-      "Sc11BXDj5zCQ0HsE2ZNfB": []
+      ]
     },
     "chapters": {
       "s7-math": [
@@ -139,7 +154,18 @@
           "name": "helo"
         }
       ],
-      "8JyMXx5HeEMkcb89kh3gA": []
+      "8JyMXx5HeEMkcb89kh3gA": [],
+      "JBxcu_wc2strVJwCP3b2T": [],
+      "meBGr7EtYzSkG5BpjfYry": [
+        {
+          "id": "uGGGZbyFtRKEyEJdfskxy",
+          "name": "chap 1"
+        }
+      ],
+      "k_ytQJV6-Gh-Z49uWAUW3": [],
+      "TYY4vcETRGVcmoWUXzCcW": [],
+      "BCd4x2GSW2gNlVn_1m4vi": [],
+      "WfwTMMpLIvmPvRBG5wpXl": []
     },
     "topics": {
       "c7-m1": [
@@ -296,7 +322,21 @@
           "pdf": "https://youtu.be/9UNIK5wIKBU?si=AaHJJpXfA0zfTyZu"
         }
       ],
-      "GXZldehFKBCsWe2cFPHu5": []
+      "GXZldehFKBCsWe2cFPHu5": [],
+      "uGGGZbyFtRKEyEJdfskxy": [
+        {
+          "id": "3x40-JspwSgRmmWon7M9e",
+          "name": "intro to programming",
+          "video": "https://www.youtube.com/live/Dwq4CuD5vL4?si=TSnWphPQpSMZ2U1D",
+          "pdf": "https://youtu.be/9UNIK5wIKBU?si=AaHJJpXfA0zfTyZu"
+        },
+        {
+          "id": "B8rYa6zXWh0_WTm-8MAb1",
+          "name": "best programming languages",
+          "video": "https://youtu.be/9UNIK5wIKBU?si=AaHJJpXfA0zfTyZu",
+          "pdf": "https://youtu.be/9UNIK5wIKBU?si=AaHJJpXfA0zfTyZu"
+        }
+      ]
     }
   }
 }

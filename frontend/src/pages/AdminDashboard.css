@@ -60,16 +60,23 @@
   text-align: left;
 }
 
+.users-list .table-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+}
+
 .users-list table {
   width: 100%;
   border-collapse: collapse;
   margin-bottom: 2rem;
+  min-width: 600px; /* Ensure table has a minimum width */
 }
 
 .users-list th, .users-list td {
   border: 1px solid var(--header-border);
   padding: 0.8rem;
   text-align: left;
+  white-space: nowrap; /* Prevent content from wrapping */
 }
 
 .users-list th {
@@ -139,4 +146,60 @@
 
 .add-button:hover {
   background-color: var(--button-hover-bg);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 1rem;
+  }
+
+  .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .admin-header h2 {
+    font-size: 2rem;
+  }
+
+  .logout-button {
+    padding: 0.6rem 1.2rem;
+    width: 100%;
+  }
+
+  .user-management {
+    padding: 1rem;
+  }
+
+  .user-management h3 {
+    font-size: 1.5rem;
+  }
+
+  .users-list th, .users-list td {
+    padding: 0.6rem;
+  }
+
+  .action-button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+  
+  .add-user-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .add-button {
+    width: 100%;
+    padding: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-header h2 {
+    font-size: 1.8rem;
+  }
 }

@@ -3,6 +3,8 @@ import AuthContext from '../context/AuthContext';
 import ProgressBar from '../components/ProgressBar';
 import { iconMap } from '../utils/iconMap'; // Import shared icon map
 import { useNavigate } from 'react-router-dom';
+import { getYouTubeEmbedUrl } from '../utils/youtubeUtils';
+// AI chat feature removed from backend; component disabled
 import './HomePage.css'; // Keep the same styles
 
 const SelectorPage = () => {
@@ -157,10 +159,10 @@ const SelectorPage = () => {
     </div>
   );
 
-  const renderCard = (item, onClick, IconComponent) => (
-      <div key={item.id} className="card" onClick={() => onClick(item)}>
-          {IconComponent && <div className="card-icon"><IconComponent /></div>}
-          <div className="card-name">{item.name}</div>
+  const renderListItem = (item, onClick, IconComponent) => (
+      <div key={item.id} className="list-item" onClick={() => onClick(item)}>
+          {IconComponent && <div className="list-item-icon"><IconComponent /></div>}
+          <div className="list-item-name">{item.name}</div>
       </div>
   );
 
@@ -184,8 +186,8 @@ const SelectorPage = () => {
         {!selectedGrade && (
           <div className="selector animate-in">
             <h2>Select Grade</h2>
-            <div className="card-container">
-              {grades.map((grade) => renderCard(grade, handleGradeSelect, iconMap[grade.icon]))}
+            <div className="list-container">
+              {grades.map((grade) => renderListItem(grade, handleGradeSelect, iconMap[grade.icon]))}
             </div>
           </div>
         )}
@@ -195,8 +197,8 @@ const SelectorPage = () => {
           <div className="selector animate-in">
             <h2>Select Subject</h2>
             {loading && <p>Loading subjects...</p>}
-            <div className="card-container">
-              {subjects.map((subject) => renderCard(subject, handleSubjectSelect, iconMap[subject.icon]))}
+            <div className="list-container">
+              {subjects.map((subject) => renderListItem(subject, handleSubjectSelect, iconMap[subject.icon]))}
             </div>
           </div>
         )}
@@ -206,8 +208,8 @@ const SelectorPage = () => {
             <div className="selector animate-in">
                 <h2>Select Chapter</h2>
                 {loading && <p>Loading chapters...</p>}
-                <div className="card-container">
-                    {chapters.map((chapter) => renderCard(chapter, handleChapterSelect))}
+                <div className="list-container">
+                    {chapters.map((chapter) => renderListItem(chapter, handleChapterSelect))}
                 </div>
             </div>
         )}
@@ -217,8 +219,8 @@ const SelectorPage = () => {
           <div className="selector animate-in">
             <h2>Select Topic</h2>
             {loading && <p>Loading topics...</p>}
-            <div className="card-container">
-              {topics.map((topic) => renderCard(topic, handleTopicSelect))}
+            <div className="list-container">
+              {topics.map((topic) => renderListItem(topic, handleTopicSelect))}
             </div>
           </div>
         )}
@@ -227,18 +229,28 @@ const SelectorPage = () => {
       {selectedTopic && (
         <div className="topic-content animate-in">
           <h2>{selectedTopic.name}</h2>
-          <div className="video-container">
-            <iframe
-              src={selectedTopic.video}
-              title={selectedTopic.name}
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            ></iframe>
+          <div className="topic-view-container">
+            {/* Right Column: Video and Resources */}
+            <div className="topic-view-right">
+              <div className="video-container">
+                <iframe
+                  src={getYouTubeEmbedUrl(selectedTopic.video)}
+                  title={selectedTopic.name}
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                ></iframe>
+              </div>
+              <a href={selectedTopic.pdf} download className="download-button">
+                Download Notes (PDF)
+              </a>
+            </div>
+
+            {/* Left Column: AI Chat (removed) */}
+            <div className="topic-view-left">
+              <div className="ai-removed-note">AI chat feature is not available.</div>
+            </div>
           </div>
-          <a href={selectedTopic.pdf} download className="download-button">
-            Download Notes (PDF)
-          </a>
         </div>
       )}
     </div>
